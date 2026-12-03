@@ -264,7 +264,7 @@ and kubeseal/Restic archives from `/usr/local/src`, keeping each current version
 | cert-manager | chart `v1.21.3` | `kubernetes/gitops/infrastructure/cert-manager/cert-manager.yaml` | [Releases](https://github.com/cert-manager/cert-manager/releases) | Includes controller and CRDs |
 | Headlamp | chart `0.46.0` (app `0.46.0`) | `kubernetes/gitops/infrastructure/headlamp/headlamp.yaml` | [Releases](https://github.com/kubernetes-sigs/headlamp/releases) | Select Helm chart release |
 | Sealed Secrets | chart `2.20.0` (app `0.40.0`) | `kubernetes/gitops/infrastructure/sealed-secrets/sealed-secrets.yaml` | [Releases](https://github.com/bitnami-labs/sealed-secrets/releases) | Chart differs from controller; retain keys |
-| Umami | image `3.4.1` | `kubernetes/resources/umami/deployment.yaml` | [Releases](https://github.com/umami-software/umami/releases) | Startup migrates databases |
+| Umami | image `3.5.1` | `kubernetes/resources/umami/deployment.yaml` | [Releases](https://github.com/umami-software/umami/releases) | Startup migrates databases |
 | Copyparty | image `1.20.26` | `kubernetes/resources/copyparty/deployment.yaml` | [Releases](https://github.com/9001/copyparty/releases) | Preserve access rules and media paths |
 | PostgreSQL Ansible collection | `4.2.0` | `ansible/requirements.yml` | [Releases](https://github.com/ansible-collections/community.postgresql/releases) | Reinstall requirements on PC |
 
