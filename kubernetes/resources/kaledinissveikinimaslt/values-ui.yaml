@@ -1,4 +1,4 @@
-image: ghcr.io/stitas/kaledinissveikinimaslt-ui:49a4d5a382d26d0934995d1e140f3e8665416d83
+image: ghcr.io/stitas/kaledinissveikinimaslt-ui:8c36e36964d9d029b8d9a39f944466834d0e49d8
 
 containerPort: 3000
 
